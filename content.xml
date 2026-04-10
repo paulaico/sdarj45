@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260410120420S813C0</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604101204202W3966</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA-RJ-45</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Sandra Méndez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SdA del Ciclo de Grado Medio de Instalaciones de Telecomunicaciones para el módulo de IRDST. </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775815210375</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-xrbmzv8jo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SdA: Construcción de RJ-45 y elaboración de un tutorial.</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SdA: Construcción de RJ-45 y elaboración de un tutorial.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-xrbmzv8jo</odePageId>
+      <odeBlockId>block-mnrcc5i3-k665fbnvb</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-xrbmzv8jo</odePageId>
+          <odeBlockId>block-mnrcc5i3-k665fbnvb</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i4-mim569i4t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="{{context_path}}/content/resources/rj45-45j8.jpg" alt="" width="519" height="346" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"{{context_path}}/content/resources/rj45-45j8.jpg\" alt=\"\" width=\"519\" height=\"346\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-3a9rh106t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción de la SdA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción de la SdA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-3a9rh106t</odePageId>
+      <odeBlockId>block-mnrcc5i5-leg72z4fx</odeBlockId>
+      <blockName>SdA: Instalación del cableado de redes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-3a9rh106t</odePageId>
+          <odeBlockId>block-mnrcc5i5-leg72z4fx</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i5-61aroh0cf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Etapa educativa:</strong> Ciclo Formativo de Grado Medio</p>
+<p><strong>Grupo:</strong> 1º Instalaciones de Telecomunicaciones</p>
+<p><strong>Módulo:</strong> Infraestructuras de Redes de Datos y Sistemas de Telefonía</p>
+<p><strong>Agrupamientos:</strong> a lo largo del desarrollo de la situación de aprendizaje se llevarán a cabo diferentes tipos de agrupamientos que se considera que se adaptan a las diferentes tareas y actividades que vamos a realizar. Los agrupamientos serán: gran grupo o grupo-clase, trabajo individual y grupos fijos.</p>
+<p><strong>Temporalización: </strong>lo primero que me gustaría destacar es que las clases del módulo de Redes de IT1 se dividen en 6h semanales siguiendo la forma 2-2-2, por lo tanto, quiero resaltar que esta situación de aprendizaje se basa en sesiones de 2h. Dicho esto, la situación de aprendizaje tendrá una duración de 14h. </p>
+<p><em>Sesión 1 (2h)</em></p>
+<p>Explicaciones teóricas. Presentamos las herramientas y vemos el procedimiento de montaje.<br />Visualización de tutoriales para analizar visualmente el procedimiento. <br />Analizamos las herramientas del taller y nos vamos familiarizando con el material para saber reconocerlo. </p>
+<p><em>Sesión 2, 3 y 4 (6h)</em></p>
+<p>Cada alumno/a realiza un conector RJ-45 macho directo, otro cruzado y un latiguillo RJ-45 a roseta o RJ-45 hembra. <br />Cada alumno/a realiza su propia evaluación usando el tester de cableado y evaluando qué pines funcionan. Si es posible, se repara, si no es posible, el alumno anota los pines que no funcionan y calcula su propia nota. Entrega la calificación al profesor. Se realiza una evaluación por cada latiguillo. </p>
+<p><em>Sesión 5 (1h)</em></p>
+<p>Realizamos una evaluación a través de la tarea kahoot donde evaluamos los conocimientos del tema actual de redes y el conocimiento sobre la actividad de montaje de latiguillos. </p>
+<p><em>Sesión 5, 6 y 7 (5h)</em></p>
+<p>Grupalmente el alumnado preparar un video tutorial sobre cómo realizar el conexionado de los conectores RJ-45 macho y hembra. Se presentan ante la clase y se evalúa. </p>
+<p><strong>Productos intermedios y producto final: </strong>cada alumno/a realizará sus propios conector latiguillo RJ.45, una evaluación en kahoot generando su propio análisis y comprensión del tema y un video tutorial sobre el proceso que se debe llevar a cabo. </p>
+<p><strong>Recursos y herramientas tecnológicas (alumnado): </strong>móvil, ordenador, pantalla interactiva del aula. </p>
+<p><strong>Recursos y herramientas tecnológicas (docente): </strong>pantalla interactiva del aula, ordenador, iDoceo, Aulas Virtuales del CIFP. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Etapa educativa:</strong> Ciclo Formativo de Grado Medio</p>\n<p><strong>Grupo:</strong> 1º Instalaciones de Telecomunicaciones</p>\n<p><strong>Módulo:</strong> Infraestructuras de Redes de Datos y Sistemas de Telefonía</p>\n<p><strong>Agrupamientos:</strong> a lo largo del desarrollo de la situación de aprendizaje se llevarán a cabo diferentes tipos de agrupamientos que se considera que se adaptan a las diferentes tareas y actividades que vamos a realizar. Los agrupamientos serán: gran grupo o grupo-clase, trabajo individual y grupos fijos.</p>\n<p><strong>Temporalización: </strong>lo primero que me gustaría destacar es que las clases del módulo de Redes de IT1 se dividen en 6h semanales siguiendo la forma 2-2-2, por lo tanto, quiero resaltar que esta situación de aprendizaje se basa en sesiones de 2h. Dicho esto, la situación de aprendizaje tendrá una duración de 14h. </p>\n<p><em>Sesión 1 (2h)</em></p>\n<p>Explicaciones teóricas. Presentamos las herramientas y vemos el procedimiento de montaje.<br />Visualización de tutoriales para analizar visualmente el procedimiento. <br />Analizamos las herramientas del taller y nos vamos familiarizando con el material para saber reconocerlo. </p>\n<p><em>Sesión 2, 3 y 4 (6h)</em></p>\n<p>Cada alumno/a realiza un conector RJ-45 macho directo, otro cruzado y un latiguillo RJ-45 a roseta o RJ-45 hembra. <br />Cada alumno/a realiza su propia evaluación usando el tester de cableado y evaluando qué pines funcionan. Si es posible, se repara, si no es posible, el alumno anota los pines que no funcionan y calcula su propia nota. Entrega la calificación al profesor. Se realiza una evaluación por cada latiguillo. </p>\n<p><em>Sesión 5 (1h)</em></p>\n<p>Realizamos una evaluación a través de la tarea kahoot donde evaluamos los conocimientos del tema actual de redes y el conocimiento sobre la actividad de montaje de latiguillos. </p>\n<p><em>Sesión 5, 6 y 7 (5h)</em></p>\n<p>Grupalmente el alumnado preparar un video tutorial sobre cómo realizar el conexionado de los conectores RJ-45 macho y hembra. Se presentan ante la clase y se evalúa. </p>\n<p><strong>Productos intermedios y producto final: </strong>cada alumno/a realizará sus propios conector latiguillo RJ.45, una evaluación en kahoot generando su propio análisis y comprensión del tema y un video tutorial sobre el proceso que se debe llevar a cabo. </p>\n<p><strong>Recursos y herramientas tecnológicas (alumnado): </strong>móvil, ordenador, pantalla interactiva del aula. </p>\n<p><strong>Recursos y herramientas tecnológicas (docente): </strong>pantalla interactiva del aula, ordenador, iDoceo, Aulas Virtuales del CIFP. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-643rx8sf9</odePageId>
+  <odeParentPageId>page-mnrcc5i3-3a9rh106t</odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-643rx8sf9</odePageId>
+      <odeBlockId>block-mnrcc5i5-2cqhqvw87</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-643rx8sf9</odePageId>
+          <odeBlockId>block-mnrcc5i5-2cqhqvw87</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i5-fh19bss2u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Descripción y justificación</strong></p>
+<p><strong></strong>El objetivo de la situación del aprendizaje es que el alumnado del primer curso del Ciclo de Grado Medio de Instalaciones de Telecomunicaciones sea capaz de adquirir los conceptos y soltura necesaria para la elaboración e instalación de conectores RJ-45 para proveer de internet una instalación de red LAN mediante cable. </p>
+<p>Este es uno de los contenidos más importantes del primer trimestre ya que es una parte que el alumnado realizará, casi con total seguridad, a lo largo de su vida laboral. Empezando desde sus primeras semanas en el Ciclo, podemos conseguir que poco a poco, adquieran la soltura y confianza que se necesita para realizar un producto correcto y funcional. </p>
+<p><strong>Relación de la SdA con los ODS </strong></p>
+<p><img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.09.png" alt="" width="138" height="138" /> <img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.16.png" alt="" width="143" height="139" /> <img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.22.png" alt="" width="141" height="140" /> <img src="{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.42.png" alt="" width="140" height="140" /></p>
+<p><strong>Relación de la SdA con los Retos del siglo XXI</strong></p>
+<ul>
+<li>Resolución pacífica de conflictos</li>
+<li>Valoración de la diversidad personal y cultural</li>
+<li>Confianza en el conocimiento como motor de desarrollo</li>
+<li>Respeto al medio ambiente</li>
+</ul>
+<p><strong>Descripción del producto final </strong></p>
+<p>El objetivo de esta SdA es que el/la alumno/a realice, junto con sus compañeros de grupo, un video tutorial donde se muestre y describa el paso a paso exacto que se debe realizar con meticuloso cuidado para construir diferentes tipos de conectores RJ-45 con cable UTP. </p>
+<p>Como producto intermedio, cabe destacar, que el alumno, en individual, también debe realizar sus propios conectores para su evaluación. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Descripción y justificación</strong></p>\n<p><strong></strong>El objetivo de la situación del aprendizaje es que el alumnado del primer curso del Ciclo de Grado Medio de Instalaciones de Telecomunicaciones sea capaz de adquirir los conceptos y soltura necesaria para la elaboración e instalación de conectores RJ-45 para proveer de internet una instalación de red LAN mediante cable. </p>\n<p>Este es uno de los contenidos más importantes del primer trimestre ya que es una parte que el alumnado realizará, casi con total seguridad, a lo largo de su vida laboral. Empezando desde sus primeras semanas en el Ciclo, podemos conseguir que poco a poco, adquieran la soltura y confianza que se necesita para realizar un producto correcto y funcional. </p>\n<p><strong>Relación de la SdA con los ODS </strong></p>\n<p><img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.09.png\" alt=\"\" width=\"138\" height=\"138\" /> <img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.16.png\" alt=\"\" width=\"143\" height=\"139\" /> <img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.22.png\" alt=\"\" width=\"141\" height=\"140\" /> <img src=\"{{context_path}}/content/resources/Captura_de_pantalla_2024-11-15_a_las_12.35.42.png\" alt=\"\" width=\"140\" height=\"140\" /></p>\n<p><strong>Relación de la SdA con los Retos del siglo XXI</strong></p>\n<ul>\n<li>Resolución pacífica de conflictos</li>\n<li>Valoración de la diversidad personal y cultural</li>\n<li>Confianza en el conocimiento como motor de desarrollo</li>\n<li>Respeto al medio ambiente</li>\n</ul>\n<p><strong>Descripción del producto final </strong></p>\n<p>El objetivo de esta SdA es que el/la alumno/a realice, junto con sus compañeros de grupo, un video tutorial donde se muestre y describa el paso a paso exacto que se debe realizar con meticuloso cuidado para construir diferentes tipos de conectores RJ-45 con cable UTP. </p>\n<p>Como producto intermedio, cabe destacar, que el alumno, en individual, también debe realizar sus propios conectores para su evaluación. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-znxe3zktr</odePageId>
+  <odeParentPageId>page-mnrcc5i3-3a9rh106t</odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-znxe3zktr</odePageId>
+      <odeBlockId>block-mnrcc5i6-5oycrt70t</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-znxe3zktr</odePageId>
+          <odeBlockId>block-mnrcc5i6-5oycrt70t</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i6-kpr1kw78a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Competencias</strong></p>
+<p>El perfil profesional del título de Técnico en Instalaciones de Telecomunicaciones queda determinado por su competencia general, sus competencias profesionales, personales y sociales, y por la relación de cualificaciones del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título. </p>
+<p>- Competencia general. </p>
+<p>La competencia general de este título consiste en montar y mantener instalaciones de telecomunicaciones y audiovisuales, instalaciones de radiocomunicaciones e instalaciones domóticas, aplicando normativa y reglamentación vigente, protocolos de calidad, seguridad y riesgos laborales, asegurando su funcionalidad y respeto al medio ambiente. </p>
+<p><strong>Objetivos del ciclo que se trabajan en la SdA</strong></p>
+<p>1. Identificar los elementos de las infraestructuras, instalaciones y equipos, analizando planos y esquemas y reconociendo los materiales y procedimientos previstos, para establecer la logística asociada al montaje y mantenimiento. </p>
+<p>5. Seleccionar el utillaje, herramientas, equipos y medios de montaje y de seguridad, analizando las condiciones de obra y considerando las operaciones a realizar, para acopiar los recursos y medios. </p>
+<p>9. Aplicar técnicas de mecanizado, conexión, medición y montaje, manejando los equipos, herramientas e instrumentos, según procedimientos establecidos y en condiciones de calidad y seguridad, para efectuar el montaje o mantenimiento de los elementos componentes de infraestructuras. </p>
+<p>16. Comprobar el conexionado, software, señales y parámetros característicos entre otros, utilizando la instrumentación y protocolos establecidos, en condiciones de calidad y seguridad, para verificar el funcionamiento de la instalación o equipo. </p>
+<p>19. Mantener comunicaciones efectivas con su grupo de trabajo, interpretando y generando instrucciones, proponiendo soluciones ante contingencias y coordinando las actividades de los miembros del grupo con actitud abierta y responsable, para integrarse en la organización de la empresa. </p>
+<p>22. Identificar y valorar las oportunidades de aprendizaje y su relación con el mundo laboral, analizando las ofertas y demandas del mercado para adaptarse a diferentes puestos de trabajo. </p>
+<p><strong>Resultados de Aprendizaje (RA) y criterios de evaluación</strong></p>
+<p><strong>RA 2.</strong> Monta canalizaciones y cableado interpretando documentación técnica y aplicando técnicas de montaje.</p>
+<p><em>Criterios:</em></p>
+<p>c) Se han descrito las técnicas de montaje de cableado estructurado.</p>
+<p>d) Se han seleccionado los elementos y materiales necesarios para el montaje según la documentación técnica.</p>
+<p>h) Se han realizado las diferentes conexiones.</p>
+<p>i) Se han realizado las pruebas funcionales.</p>
+<p><strong>RA 3</strong>. Instala infraestructuras de redes locales cableadas interpretando documentación técnica y aplicando técnicas de conexionado y montaje.</p>
+<p><em>Criterios:</em></p>
+<p>b) Se han preparado los distintos tipos de cables (par trenzado, fibra óptica, entre otros).</p>
+<p>c) Se han colocado los conectores correspondientes a cada tipo de cable.</p>
+<p><strong>Contenidos mínimos de la SdA</strong></p>
+<p>Se ha superado al menos la mitad más uno de los criterios de evaluación enunciados en esta SdA. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Competencias</strong></p>\n<p>El perfil profesional del título de Técnico en Instalaciones de Telecomunicaciones queda determinado por su competencia general, sus competencias profesionales, personales y sociales, y por la relación de cualificaciones del Catálogo Nacional de Cualificaciones Profesionales incluidas en el título. </p>\n<p>- Competencia general. </p>\n<p>La competencia general de este título consiste en montar y mantener instalaciones de telecomunicaciones y audiovisuales, instalaciones de radiocomunicaciones e instalaciones domóticas, aplicando normativa y reglamentación vigente, protocolos de calidad, seguridad y riesgos laborales, asegurando su funcionalidad y respeto al medio ambiente. </p>\n<p><strong>Objetivos del ciclo que se trabajan en la SdA</strong></p>\n<p>1. Identificar los elementos de las infraestructuras, instalaciones y equipos, analizando planos y esquemas y reconociendo los materiales y procedimientos previstos, para establecer la logística asociada al montaje y mantenimiento. </p>\n<p>5. Seleccionar el utillaje, herramientas, equipos y medios de montaje y de seguridad, analizando las condiciones de obra y considerando las operaciones a realizar, para acopiar los recursos y medios. </p>\n<p>9. Aplicar técnicas de mecanizado, conexión, medición y montaje, manejando los equipos, herramientas e instrumentos, según procedimientos establecidos y en condiciones de calidad y seguridad, para efectuar el montaje o mantenimiento de los elementos componentes de infraestructuras. </p>\n<p>16. Comprobar el conexionado, software, señales y parámetros característicos entre otros, utilizando la instrumentación y protocolos establecidos, en condiciones de calidad y seguridad, para verificar el funcionamiento de la instalación o equipo. </p>\n<p>19. Mantener comunicaciones efectivas con su grupo de trabajo, interpretando y generando instrucciones, proponiendo soluciones ante contingencias y coordinando las actividades de los miembros del grupo con actitud abierta y responsable, para integrarse en la organización de la empresa. </p>\n<p>22. Identificar y valorar las oportunidades de aprendizaje y su relación con el mundo laboral, analizando las ofertas y demandas del mercado para adaptarse a diferentes puestos de trabajo. </p>\n<p><strong>Resultados de Aprendizaje (RA) y criterios de evaluación</strong></p>\n<p><strong>RA 2.</strong> Monta canalizaciones y cableado interpretando documentación técnica y aplicando técnicas de montaje.</p>\n<p><em>Criterios:</em></p>\n<p>c) Se han descrito las técnicas de montaje de cableado estructurado.</p>\n<p>d) Se han seleccionado los elementos y materiales necesarios para el montaje según la documentación técnica.</p>\n<p>h) Se han realizado las diferentes conexiones.</p>\n<p>i) Se han realizado las pruebas funcionales.</p>\n<p><strong>RA 3</strong>. Instala infraestructuras de redes locales cableadas interpretando documentación técnica y aplicando técnicas de conexionado y montaje.</p>\n<p><em>Criterios:</em></p>\n<p>b) Se han preparado los distintos tipos de cables (par trenzado, fibra óptica, entre otros).</p>\n<p>c) Se han colocado los conectores correspondientes a cada tipo de cable.</p>\n<p><strong>Contenidos mínimos de la SdA</strong></p>\n<p>Se ha superado al menos la mitad más uno de los criterios de evaluación enunciados en esta SdA. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-fkodubbzx</odePageId>
+  <odeParentPageId>page-mnrcc5i3-3a9rh106t</odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-fkodubbzx</odePageId>
+      <odeBlockId>block-mnrcc5i6-9b2w9l22c</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-fkodubbzx</odePageId>
+          <odeBlockId>block-mnrcc5i6-9b2w9l22c</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i6-7turwjowx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Metodologías activas empleadas en la SdA y recursos para su aplicación</strong></p>
+<ul>
+<li>Clase tradicional: el docente, empleando la pizarra digital, realiza las explicaciones pertinentes para el desarrollo correcto de la SdA. </li>
+<li>Gamificación: Kahoot y PC/móvil/tablet</li>
+<li>Aprendizaje cooperativo y ABP: el alumnado emplea el material y herramientas técnicas necesarias para realizar el montaje del cableado. En grupos, grabarán el videotutorial usando teléfonos y PCs, así como algún editor de imágenes y vídeo. </li>
+</ul>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Metodologías activas empleadas en la SdA y recursos para su aplicación</strong></p>\n<ul>\n<li>Clase tradicional: el docente, empleando la pizarra digital, realiza las explicaciones pertinentes para el desarrollo correcto de la SdA. </li>\n<li>Gamificación: Kahoot y PC/móvil/tablet</li>\n<li>Aprendizaje cooperativo y ABP: el alumnado emplea el material y herramientas técnicas necesarias para realizar el montaje del cableado. En grupos, grabarán el videotutorial usando teléfonos y PCs, así como algún editor de imágenes y vídeo. </li>\n</ul>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-uhllrfde4</odePageId>
+  <odeParentPageId>page-mnrcc5i3-3a9rh106t</odeParentPageId>
+  <pageName>4. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-uhllrfde4</odePageId>
+      <odeBlockId>block-mnrcc5i6-m707glssa</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-uhllrfde4</odePageId>
+          <odeBlockId>block-mnrcc5i6-m707glssa</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i6-c40ss7gsp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><strong>Plan de igualdad</strong></p>
+<p>Desde el ciclo de Instalaciones de Telecomunicaciones, en todo momento y de manera transversal, se fomenta el plan de igualdad. Actualmente, el número de alumnas en nuestras aulas es muy bajo (una o dos alumnas únicamente por clase) por lo que se fomenta el trabajo cooperativo en grupos mixtos para trabajar todos juntos en igualdad y fomentando este tipo de enseñanzas entre la mujer. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><strong>Plan de igualdad</strong></p>\n<p>Desde el ciclo de Instalaciones de Telecomunicaciones, en todo momento y de manera transversal, se fomenta el plan de igualdad. Actualmente, el número de alumnas en nuestras aulas es muy bajo (una o dos alumnas únicamente por clase) por lo que se fomenta el trabajo cooperativo en grupos mixtos para trabajar todos juntos en igualdad y fomentando este tipo de enseñanzas entre la mujer. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-awd5cyenl</odePageId>
+  <odeParentPageId>page-mnrcc5i3-3a9rh106t</odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-awd5cyenl</odePageId>
+      <odeBlockId>block-mnrcc5i6-1i0dev0py</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-awd5cyenl</odePageId>
+          <odeBlockId>block-mnrcc5i6-1i0dev0py</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i6-myen0g6nq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>No habrá actividades complementarias o extraescolares vinculadas a la SdA. </p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>No habrá actividades complementarias o extraescolares vinculadas a la SdA. </p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnrcc5i3-k4fxc8oz1</odePageId>
+  <odeParentPageId>page-mnrcc5i3-3a9rh106t</odeParentPageId>
+  <pageName>6. Atribución y fichero descargable.</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y fichero descargable.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-k4fxc8oz1</odePageId>
+      <odeBlockId>block-mnrcc5i6-2b9dertrq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-k4fxc8oz1</odePageId>
+          <odeBlockId>block-mnrcc5i6-2b9dertrq</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i6-ac1vpuoop</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="{{context_path}}/content/resources/img0.png" width="1133" height="128" alt="Licencia CC" /></p>
+<p>Enlace que permita la descarga de la situación de aprendizaje en formato .elp</p>
+<p></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"{{context_path}}/content/resources/img0.png\" width=\"1133\" height=\"128\" alt=\"Licencia CC\" /></p>\n<p>Enlace que permita la descarga de la situación de aprendizaje en formato .elp</p>\n<p></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnrcc5i3-k4fxc8oz1</odePageId>
+      <odeBlockId>block-mnrcc5i6-12qldi0yu</odeBlockId>
+      <blockName>Descargar archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnrcc5i3-k4fxc8oz1</odePageId>
+          <odeBlockId>block-mnrcc5i6-12qldi0yu</odeBlockId>
+          <odeIdeviceId>idevice-mnrcc5i6-aalglon2i</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>SdA: elaboración de conectores RJ-45 y videotutorial</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>SdA del Ciclo de Grado Medio de Instalaciones de Telecomunicaciones para el módulo de IRDST.</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>-</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a href="exe-package:elp">Descargar el fichero .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
